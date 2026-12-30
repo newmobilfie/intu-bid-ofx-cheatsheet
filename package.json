@@ -1,0 +1,34 @@
+{
+  "name": "intu-bid-ofx-cheatsheet",
+  "version": "1.0.0",
+  "description": "Open <INTU.BID> financial institution reference, zero-dependency OFX 1.02 / .QBO SGML static header linter CLI, and CC0-1.0 anonymized multi-format bank statement test fixtures.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "ofx-qbo-lint": "./bin/ofx-qbo-lint.mjs"
+  },
+  "scripts": {
+    "test": "node --test test/linter.test.mjs",
+    "lint:sample": "node bin/ofx-qbo-lint.mjs fixtures/qbo_ofx_qfx/spec2026__ca__td_canada_trust_2.qfx"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "ofx",
+    "qbo",
+    "qfx",
+    "intu-bid",
+    "quickbooks",
+    "xero",
+    "camt053",
+    "bai2",
+    "fintech",
+    "bank-statements"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/newmobilfie/intu-bid-ofx-cheatsheet.git"
+  },
+  "homepage": "https://statementfeed.com/tools/fix-qbo-intu-bid-error"
+}

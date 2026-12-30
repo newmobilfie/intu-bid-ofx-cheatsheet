@@ -1,0 +1,7 @@
+TransferWise ID,Date,Date Time,Amount,Currency,Description,Payment Reference,Running Balance,Exchange From,Exchange To,Exchange Rate,Payer Name,Payee Name,Payee Account Number,Merchant,Card Last Four Digits,Card Holder Full Name,Attachment,Note,Total fees,Exchange To Amount,Transaction Type,Transaction Details Type
+TRANSFER-98231011,02-03-2026,02-03-2026 09:14:22.104,12500.00,GBP,Received money from Acme UK Ltd,INV-UK-901,54500.00,,,,Client Payer Ltd,,,,,,,,0.00,,CREDIT,DEPOSIT
+CARD-98231044,05-03-2026,05-03-2026 11:40:05.331,-189.50,GBP,Card transaction of 189.50 GBP issued by TfL London,,54310.50,,,,,Vendor Payee,,TfL London,7731,Jamie Patel,,,0.00,,DEBIT,CARD
+TRANSFER-98231098,09-03-2026,09-03-2026 15:02:19.002,-3420.75,GBP,Sent money to Berlin GmbH (FX EUR),CONTRACT-DE-04,50889.75,GBP,EUR,1.1682,,Vendor Payee,,,,,,,14.25,,DEBIT,MONEY_ADDED
+DIRECT_DEBIT-98231150,14-03-2026,14-03-2026 08:22:47.880,-45.00,GBP,Xero UK Monthly Subscription,XERO-DD-03,50844.75,,,,,Vendor Payee,,,,,,,0.00,,DEBIT,DIRECT_DEBIT
+TRANSFER-98231211,21-03-2026,21-03-2026 17:55:11.019,6800.00,GBP,Received money from Northwind Consulting,INV-UK-915,57644.75,,,,Client Payer Ltd,,,,,,,,0.00,,CREDIT,DEPOSIT
+CARD-98231299,27-03-2026,27-03-2026 13:18:40.412,-612.40,GBP,Card transaction of 612.40 GBP issued by British Airways,,57032.35,,,,,Vendor Payee,,British Airways,7731,Jamie Patel,,,0.00,,DEBIT,CARD

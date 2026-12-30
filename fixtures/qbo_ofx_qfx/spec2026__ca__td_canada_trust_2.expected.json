@@ -1,0 +1,47 @@
+{
+  "provenance": "synthesized_from_official_2026_spec",
+  "specReference": "https://financialdataexchange.org/OFX",
+  "country": "CA",
+  "bank": "td_bank",
+  "currency": "CAD",
+  "txCount": 5,
+  "netDeltaMinor": "991485",
+  "openingBalanceMinor": "4100000",
+  "closingBalanceMinor": "5091485",
+  "intuBid": "2",
+  "bankId": "00400002",
+  "acctId": "50192837",
+  "isCreditCard": false,
+  "transactions": [
+    {
+      "date": "2026-03-03",
+      "description": "E-TRANSFER IN TORONTO CLIENT",
+      "amountMinor": "920000",
+      "amountFormatted": "9200.00"
+    },
+    {
+      "date": "2026-03-07",
+      "description": "ROGERS BUSINESS TELECOM",
+      "amountMinor": "-14850",
+      "amountFormatted": "-148.50"
+    },
+    {
+      "date": "2026-03-14",
+      "description": "COMMERCIAL RENT VANCOUVER",
+      "amountMinor": "-285000",
+      "amountFormatted": "-2850.00"
+    },
+    {
+      "date": "2026-03-20",
+      "description": "SHOPIFY PAYOUT CAD",
+      "amountMinor": "432575",
+      "amountFormatted": "4325.75"
+    },
+    {
+      "date": "2026-03-27",
+      "description": "AIR CANADA CORPORATE TRAVEL",
+      "amountMinor": "-61240",
+      "amountFormatted": "-612.40"
+    }
+  ]
+}

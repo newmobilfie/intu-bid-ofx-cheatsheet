@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Document xmlns="urn:iso:std:iso:20022:tech:xsd:camt.053.001.08">
+  <BkToCstmrStmt>
+    <GrpHdr>
+      <MsgId>HSBCNET-UK-2026-03</MsgId>
+      <CreDtTm>2026-03-31T23:50:00Z</CreDtTm>
+    </GrpHdr>
+    <Stmt>
+      <Id>HBUK-2026-03</Id>
+      <ElctrncSeqNb>3</ElctrncSeqNb>
+      <CreDtTm>2026-03-31T23:50:00Z</CreDtTm>
+      <Acct>
+        <Id><IBAN>GB29HBUK40051520938471</IBAN></Id>
+        <Ccy>GBP</Ccy>
+        <Svcr><FinInstnId><BICFI>HBUKGB4BXXX</BICFI></FinInstnId></Svcr>
+      </Acct>
+      <Bal>
+        <Tp><CdOrPrtry><Cd>OPBD</Cd></CdOrPrtry></Tp>
+        <Amt Ccy="GBP">95000.00</Amt>
+        <CdtDbtInd>CRDT</CdtDbtInd>
+        <Dt><Dt>2026-03-01</Dt></Dt>
+      </Bal>
+      <Bal>
+        <Tp><CdOrPrtry><Cd>CLBD</Cd></CdOrPrtry></Tp>
+        <Amt Ccy="GBP">106102.50</Amt>
+        <CdtDbtInd>CRDT</CdtDbtInd>
+        <Dt><Dt>2026-03-31</Dt></Dt>
+      </Bal>
+      <Ntry>
+        <NtryRef>HSBC-NTRY-001</NtryRef>
+        <Amt Ccy="GBP">8400.00</Amt>
+        <CdtDbtInd>CRDT</CdtDbtInd>
+        <RvslInd>false</RvslInd>
+        <Sts><Cd>BOOK</Cd></Sts>
+        <BookgDt><Dt>2026-03-02</Dt></BookgDt>
+        <ValDt><Dt>2026-03-02</Dt></ValDt>
+        <NtryDtls><TxDtls><RmtInf><Ustrd>BACS CREDIT NORTHWIND UK LTD</Ustrd></RmtInf></TxDtls></NtryDtls>
+      </Ntry>
+      <Ntry>
+        <NtryRef>HSBC-NTRY-002</NtryRef>
+        <Amt Ccy="GBP">42.80</Amt>
+        <CdtDbtInd>DBIT</CdtDbtInd>
+        <RvslInd>false</RvslInd>
+        <Sts><Cd>BOOK</Cd></Sts>
+        <BookgDt><Dt>2026-03-06</Dt></BookgDt>
+        <ValDt><Dt>2026-03-06</Dt></ValDt>
+        <NtryDtls><TxDtls><RmtInf><Ustrd>CARD PAYMENT TFL LONDON</Ustrd></RmtInf></TxDtls></NtryDtls>
+      </Ntry>
+      <Ntry>
+        <NtryRef>HSBC-NTRY-003</NtryRef>
+        <Amt Ccy="GBP">36.00</Amt>
+        <CdtDbtInd>DBIT</CdtDbtInd>
+        <RvslInd>false</RvslInd>
+        <Sts><Cd>BOOK</Cd></Sts>
+        <BookgDt><Dt>2026-03-11</Dt></BookgDt>
+        <ValDt><Dt>2026-03-11</Dt></ValDt>
+        <NtryDtls><TxDtls><RmtInf><Ustrd>DD XERO UK LIMITED</Ustrd></RmtInf></TxDtls></NtryDtls>
+      </Ntry>
+      <Ntry>
+        <NtryRef>HSBC-NTRY-004</NtryRef>
+        <Amt Ccy="GBP">2250.00</Amt>
+        <CdtDbtInd>DBIT</CdtDbtInd>
+        <RvslInd>false</RvslInd>
+        <Sts><Cd>BOOK</Cd></Sts>
+        <BookgDt><Dt>2026-03-17</Dt></BookgDt>
+        <ValDt><Dt>2026-03-17</Dt></ValDt>
+        <NtryDtls><TxDtls><RmtInf><Ustrd>FASTER PAYMENT OFFICE LEASE</Ustrd></RmtInf></TxDtls></NtryDtls>
+      </Ntry>
+      <Ntry>
+        <NtryRef>HSBC-NTRY-005</NtryRef>
+        <Amt Ccy="GBP">5150.50</Amt>
+        <CdtDbtInd>CRDT</CdtDbtInd>
+        <RvslInd>false</RvslInd>
+        <Sts><Cd>BOOK</Cd></Sts>
+        <BookgDt><Dt>2026-03-23</Dt></BookgDt>
+        <ValDt><Dt>2026-03-23</Dt></ValDt>
+        <NtryDtls><TxDtls><RmtInf><Ustrd>BACS CREDIT ACME LONDON CONSULTING</Ustrd></RmtInf></TxDtls></NtryDtls>
+      </Ntry>
+      <Ntry>
+        <NtryRef>HSBC-NTRY-006</NtryRef>
+        <Amt Ccy="GBP">119.20</Amt>
+        <CdtDbtInd>DBIT</CdtDbtInd>
+        <RvslInd>false</RvslInd>
+        <Sts><Cd>BOOK</Cd></Sts>
+        <BookgDt><Dt>2026-03-29</Dt></BookgDt>
+        <ValDt><Dt>2026-03-29</Dt></ValDt>
+        <NtryDtls><TxDtls><RmtInf><Ustrd>DD BRITISH TELECOM BUSINESS</Ustrd></RmtInf></TxDtls></NtryDtls>
+      </Ntry>
+    </Stmt>
+  </BkToCstmrStmt>
+</Document>

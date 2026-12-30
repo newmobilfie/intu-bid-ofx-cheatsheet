@@ -1,0 +1,53 @@
+{
+  "provenance": "synthesized_from_official_2026_spec",
+  "specReference": "https://financialdataexchange.org/OFX",
+  "country": "US",
+  "bank": "td_bank",
+  "currency": "USD",
+  "txCount": 6,
+  "netDeltaMinor": "1140985",
+  "openingBalanceMinor": "3200000",
+  "closingBalanceMinor": "4340985",
+  "intuBid": "9900",
+  "bankId": "031101266",
+  "acctId": "6601928375",
+  "isCreditCard": false,
+  "transactions": [
+    {
+      "date": "2026-03-02",
+      "description": "STRIPE MERCHANT PAYOUT ACH",
+      "amountMinor": "1450000",
+      "amountFormatted": "14500.00"
+    },
+    {
+      "date": "2026-03-05",
+      "description": "AMAZON WEB SERVICES CLOUD",
+      "amountMinor": "-189540",
+      "amountFormatted": "-1895.40"
+    },
+    {
+      "date": "2026-03-10",
+      "description": "CHECK 1042 COMMERCIAL LANDLORD",
+      "amountMinor": "-350000",
+      "amountFormatted": "-3500.00"
+    },
+    {
+      "date": "2026-03-16",
+      "description": "GUSTO PAYROLL DISBURSEMENT",
+      "amountMinor": "-620000",
+      "amountFormatted": "-6200.00"
+    },
+    {
+      "date": "2026-03-22",
+      "description": "ACME CORP INVOICE 2026-03",
+      "amountMinor": "875025",
+      "amountFormatted": "8750.25"
+    },
+    {
+      "date": "2026-03-28",
+      "description": "AT&T BUSINESS FIBER INTERNET",
+      "amountMinor": "-24500",
+      "amountFormatted": "-245.00"
+    }
+  ]
+}

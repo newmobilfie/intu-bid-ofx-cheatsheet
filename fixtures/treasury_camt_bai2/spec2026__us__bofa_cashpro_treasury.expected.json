@@ -1,0 +1,37 @@
+{
+  "provenance": "synthesized_from_official_2026_spec",
+  "specReference": "https://business.bofa.com/en-us/content/cashpro-bai2-specification.html",
+  "country": "US",
+  "bank": "bank_of_america",
+  "currency": "USD",
+  "txCount": 4,
+  "netDeltaMinor": "2424950",
+  "openingBalanceMinor": "15000000",
+  "closingBalanceMinor": "17424950",
+  "transactions": [
+    {
+      "date": "2026-03-30",
+      "description": "INCOMING WIRE ENTERPRISE CLIENT",
+      "amountMinor": "2500000",
+      "amountFormatted": "25000.00"
+    },
+    {
+      "date": "2026-03-30",
+      "description": "OUTGOING ACH CLOUD VENDOR",
+      "amountMinor": "-450000",
+      "amountFormatted": "-4500.00"
+    },
+    {
+      "date": "2026-03-30",
+      "description": "PREAUTHORIZED ACH CREDIT STRIPE",
+      "amountMinor": "1200000",
+      "amountFormatted": "12000.00"
+    },
+    {
+      "date": "2026-03-30",
+      "description": "PAYROLL FUNDING ACH DEBIT",
+      "amountMinor": "-825050",
+      "amountFormatted": "-8250.50"
+    }
+  ]
+}

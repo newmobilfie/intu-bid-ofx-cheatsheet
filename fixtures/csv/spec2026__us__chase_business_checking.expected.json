@@ -1,0 +1,55 @@
+{
+  "provenance": "synthesized_from_official_2026_spec",
+  "specReference": "https://www.chase.com/business/banking/csv-export-spec",
+  "country": "US",
+  "bank": "chase",
+  "currency": "USD",
+  "txCount": 6,
+  "netDeltaMinor": "1140985",
+  "openingBalanceMinor": "5000000",
+  "closingBalanceMinor": "6140985",
+  "transactions": [
+    {
+      "date": "2026-03-02",
+      "description": "STRIPE MERCHANT PAYOUT ACH",
+      "amountMinor": "1450000",
+      "amountFormatted": "14500.00",
+      "balanceMinor": "6450000"
+    },
+    {
+      "date": "2026-03-05",
+      "description": "AMAZON WEB SERVICES CLOUD",
+      "amountMinor": "-189540",
+      "amountFormatted": "-1895.40",
+      "balanceMinor": "6260460"
+    },
+    {
+      "date": "2026-03-10",
+      "description": "CHECK 1042 COMMERCIAL LANDLORD",
+      "amountMinor": "-350000",
+      "amountFormatted": "-3500.00",
+      "balanceMinor": "5910460"
+    },
+    {
+      "date": "2026-03-16",
+      "description": "GUSTO PAYROLL DISBURSEMENT",
+      "amountMinor": "-620000",
+      "amountFormatted": "-6200.00",
+      "balanceMinor": "5290460"
+    },
+    {
+      "date": "2026-03-22",
+      "description": "ACME CORP INVOICE 2026-03",
+      "amountMinor": "875025",
+      "amountFormatted": "8750.25",
+      "balanceMinor": "6165485"
+    },
+    {
+      "date": "2026-03-28",
+      "description": "AT&T BUSINESS FIBER INTERNET",
+      "amountMinor": "-24500",
+      "amountFormatted": "-245.00",
+      "balanceMinor": "6140985"
+    }
+  ]
+}

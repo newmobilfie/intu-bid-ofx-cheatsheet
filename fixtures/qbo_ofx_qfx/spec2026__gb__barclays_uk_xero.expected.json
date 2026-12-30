@@ -1,0 +1,53 @@
+{
+  "provenance": "synthesized_from_official_2026_spec",
+  "specReference": "https://financialdataexchange.org/OFX",
+  "country": "GB",
+  "bank": "barclays",
+  "currency": "GBP",
+  "txCount": 6,
+  "netDeltaMinor": "1110250",
+  "openingBalanceMinor": "3500000",
+  "closingBalanceMinor": "4610250",
+  "intuBid": null,
+  "bankId": "200000",
+  "acctId": "10948271",
+  "isCreditCard": false,
+  "transactions": [
+    {
+      "date": "2026-03-02",
+      "description": "BACS CREDIT NORTHWIND UK LTD",
+      "amountMinor": "840000",
+      "amountFormatted": "8400.00"
+    },
+    {
+      "date": "2026-03-06",
+      "description": "CARD PAYMENT TFL LONDON",
+      "amountMinor": "-4280",
+      "amountFormatted": "-42.80"
+    },
+    {
+      "date": "2026-03-11",
+      "description": "DD XERO UK LIMITED",
+      "amountMinor": "-3600",
+      "amountFormatted": "-36.00"
+    },
+    {
+      "date": "2026-03-17",
+      "description": "FASTER PAYMENT OFFICE LEASE",
+      "amountMinor": "-225000",
+      "amountFormatted": "-2250.00"
+    },
+    {
+      "date": "2026-03-23",
+      "description": "BACS CREDIT ACME LONDON CONSULTING",
+      "amountMinor": "515050",
+      "amountFormatted": "5150.50"
+    },
+    {
+      "date": "2026-03-29",
+      "description": "DD BRITISH TELECOM BUSINESS",
+      "amountMinor": "-11920",
+      "amountFormatted": "-119.20"
+    }
+  ]
+}

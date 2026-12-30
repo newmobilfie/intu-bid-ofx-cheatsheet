@@ -1,0 +1,53 @@
+{
+  "provenance": "synthesized_from_official_2026_spec",
+  "specReference": "https://financialdataexchange.org/OFX",
+  "country": "AU",
+  "bank": "commonwealth_bank",
+  "currency": "AUD",
+  "txCount": 6,
+  "netDeltaMinor": "1379790",
+  "openingBalanceMinor": "2450000",
+  "closingBalanceMinor": "3829790",
+  "intuBid": null,
+  "bankId": "062000",
+  "acctId": "10492837",
+  "isCreditCard": false,
+  "transactions": [
+    {
+      "date": "2026-03-02",
+      "description": "DIRECT CREDIT SYDNEY CLIENT INV 401",
+      "amountMinor": "1120000",
+      "amountFormatted": "11200.00"
+    },
+    {
+      "date": "2026-03-05",
+      "description": "WOOLWORTHS METRO SYDNEY NSW",
+      "amountMinor": "-8460",
+      "amountFormatted": "-84.60"
+    },
+    {
+      "date": "2026-03-10",
+      "description": "BPAY TELSTRA BUSINESS ACCOUNT",
+      "amountMinor": "-21500",
+      "amountFormatted": "-215.00"
+    },
+    {
+      "date": "2026-03-16",
+      "description": "DIRECT DEBIT XERO AUSTRALIA PTY",
+      "amountMinor": "-7200",
+      "amountFormatted": "-72.00"
+    },
+    {
+      "date": "2026-03-21",
+      "description": "OSKO PAYMENT MELBOURNE SUPPLIER",
+      "amountMinor": "-348050",
+      "amountFormatted": "-3480.50"
+    },
+    {
+      "date": "2026-03-28",
+      "description": "DIRECT CREDIT BRISBANE PARTNER",
+      "amountMinor": "645000",
+      "amountFormatted": "6450.00"
+    }
+  ]
+}

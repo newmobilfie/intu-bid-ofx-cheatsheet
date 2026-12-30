@@ -1,0 +1,55 @@
+{
+  "provenance": "synthesized_from_official_2026_spec",
+  "specReference": "https://wise.com/help/articles/2977956/wise-business-csv-statement-export",
+  "country": "GB",
+  "bank": "wise_business",
+  "currency": "GBP",
+  "txCount": 6,
+  "netDeltaMinor": "1503235",
+  "openingBalanceMinor": "4200000",
+  "closingBalanceMinor": "5703235",
+  "transactions": [
+    {
+      "date": "2026-03-02",
+      "description": "Received money from Acme UK Ltd",
+      "amountMinor": "1250000",
+      "amountFormatted": "12500.00",
+      "balanceMinor": "5450000"
+    },
+    {
+      "date": "2026-03-05",
+      "description": "Card transaction of 189.50 GBP issued by TfL London",
+      "amountMinor": "-18950",
+      "amountFormatted": "-189.50",
+      "balanceMinor": "5431050"
+    },
+    {
+      "date": "2026-03-09",
+      "description": "Sent money to Berlin GmbH (FX EUR)",
+      "amountMinor": "-342075",
+      "amountFormatted": "-3420.75",
+      "balanceMinor": "5088975"
+    },
+    {
+      "date": "2026-03-14",
+      "description": "Xero UK Monthly Subscription",
+      "amountMinor": "-4500",
+      "amountFormatted": "-45.00",
+      "balanceMinor": "5084475"
+    },
+    {
+      "date": "2026-03-21",
+      "description": "Received money from Northwind Consulting",
+      "amountMinor": "680000",
+      "amountFormatted": "6800.00",
+      "balanceMinor": "5764475"
+    },
+    {
+      "date": "2026-03-27",
+      "description": "Card transaction of 612.40 GBP issued by British Airways",
+      "amountMinor": "-61240",
+      "amountFormatted": "-612.40",
+      "balanceMinor": "5703235"
+    }
+  ]
+}

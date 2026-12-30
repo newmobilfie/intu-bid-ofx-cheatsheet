@@ -1,0 +1,99 @@
+{
+  "schemaVersion": "1.0.0",
+  "defaultSafeFallbackBid": "3000",
+  "sourceNote": "Curated public Web Connect <INTU.BID> reference values compiled from publicly documented QuickBooks/Quicken fidir.txt community references. Always verify against your installed QuickBooks Desktop fidir.txt directory if OLSU-1013 persists.",
+  "institutions": [
+    { "bid": "3000", "name": "Wells Fargo Bank (Universal Safe Fallback)", "country": "US", "accountTypes": ["CHECKING", "SAVINGS", "CREDITCARD"], "safeFallback": true, "note": "Widely accepted Web Connect fallback BID for generic banks and neobanks." },
+    { "bid": "10898", "name": "JPMorgan Chase Bank", "country": "US", "accountTypes": ["CHECKING", "SAVINGS", "CREDITCARD"], "alternateBids": ["2430"], "note": "Standard Chase personal, business, and credit card Web Connect BID." },
+    { "bid": "2430", "name": "Bank of America", "country": "US", "accountTypes": ["CHECKING", "SAVINGS", "CREDITCARD"], "alternateBids": ["6550", "5959", "6812"], "note": "If OLSU-1013 occurs in an older edition, try 6550, 5959, or safe fallback 3000." },
+    { "bid": "6550", "name": "Bank of America (All States / Legacy)", "country": "US", "accountTypes": ["CHECKING", "SAVINGS", "CREDITCARD"], "alternateBids": ["2430", "5959"] },
+    { "bid": "3101", "name": "American Express", "country": "US", "accountTypes": ["CREDITCARD"], "alternateBids": ["3106"], "note": "Use <CREDITCARDMSGSRSV1> without <BANKID>. Check charge vs payment sign polarity." },
+    { "bid": "12368", "name": "Capital One (Cards & Spark Business)", "country": "US", "accountTypes": ["CREDITCARD", "CHECKING", "SAVINGS"], "alternateBids": ["15573", "1009", "01236"] },
+    { "bid": "24909", "name": "Citibank (Personal & CitiBusiness)", "country": "US", "accountTypes": ["CHECKING", "SAVINGS", "CREDITCARD"], "alternateBids": ["2430"] },
+    { "bid": "1402", "name": "U.S. Bank", "country": "US", "accountTypes": ["CHECKING", "SAVINGS", "CREDITCARD"] },
+    { "bid": "7138", "name": "PNC Bank", "country": "US", "accountTypes": ["CHECKING", "SAVINGS", "CREDITCARD"], "alternateBids": ["6209"] },
+    { "bid": "9900", "name": "TD Bank (US)", "country": "US", "accountTypes": ["CHECKING", "SAVINGS", "CREDITCARD"], "alternateBids": ["12103"], "note": "Use 9900 or 12103 for TD Bank US (USD). Use BID 2 for TD Canada Trust (CAD)." },
+    { "bid": "12103", "name": "TD Bank (US Alternate Web Connect)", "country": "US", "accountTypes": ["CHECKING", "SAVINGS", "CREDITCARD"], "alternateBids": ["9900"] },
+    { "bid": "15562", "name": "Truist Bank (BB&T / SunTrust)", "country": "US", "accountTypes": ["CHECKING", "SAVINGS", "CREDITCARD"] },
+    { "bid": "53292", "name": "Fifth Third Bank", "country": "US", "accountTypes": ["CHECKING", "SAVINGS", "CREDITCARD"] },
+    { "bid": "5702", "name": "Regions Bank", "country": "US", "accountTypes": ["CHECKING", "SAVINGS", "CREDITCARD"] },
+    { "bid": "118", "name": "Citizens Bank", "country": "US", "accountTypes": ["CHECKING", "SAVINGS", "CREDITCARD"] },
+    { "bid": "12913", "name": "KeyBank", "country": "US", "accountTypes": ["CHECKING", "SAVINGS", "CREDITCARD"] },
+    { "bid": "11025", "name": "Huntington National Bank", "country": "US", "accountTypes": ["CHECKING", "SAVINGS", "CREDITCARD"] },
+    { "bid": "6157", "name": "Ally Bank", "country": "US", "accountTypes": ["CHECKING", "SAVINGS"] },
+    { "bid": "8888", "name": "Charles Schwab & Co. (Brokerage)", "country": "US", "accountTypes": ["CHECKING", "SAVINGS"], "alternateBids": ["27522"] },
+    { "bid": "27522", "name": "Charles Schwab Bank", "country": "US", "accountTypes": ["CHECKING", "SAVINGS"], "alternateBids": ["8888"] },
+    { "bid": "2", "name": "TD Canada Trust", "country": "CA", "accountTypes": ["CHECKING", "SAVINGS", "CREDITCARD"], "note": "Pair with <CURDEF>CAD. Confirm DD/MM/YYYY vs MM/DD/YYYY on CSV exports." },
+    { "bid": "1", "name": "BMO Bank of Montreal (Canada)", "country": "CA", "accountTypes": ["CHECKING", "SAVINGS", "CREDITCARD"], "note": "Canadian BMO Web Connect BID; US BMO N.A. often uses fallback 3000." },
+    { "bid": "15", "name": "RBC Royal Bank of Canada", "country": "CA", "accountTypes": ["CHECKING", "SAVINGS", "CREDITCARD"] },
+    { "bid": "25", "name": "Scotiabank (Bank of Nova Scotia)", "country": "CA", "accountTypes": ["CHECKING", "SAVINGS", "CREDITCARD"] },
+    { "bid": "5", "name": "CIBC (Canadian Imperial Bank of Commerce)", "country": "CA", "accountTypes": ["CHECKING", "SAVINGS", "CREDITCARD"] },
+    { "bid": "3000", "name": "Discover Bank & Discover Card (Fallback)", "country": "US", "accountTypes": ["CREDITCARD", "CHECKING", "SAVINGS"], "alternateBids": ["7101"], "usesUniversalFallback": true, "note": "Legacy community lists reference 7101; 3000 is the safest universal Web Connect fallback." },
+    { "bid": "3000", "name": "USAA Federal Savings Bank (Fallback)", "country": "US", "accountTypes": ["CHECKING", "SAVINGS", "CREDITCARD"], "alternateBids": ["5949"], "usesUniversalFallback": true, "note": "Legacy community lists reference 5949; 3000 is the safest universal fallback." },
+    { "bid": "3000", "name": "Apple Card (Goldman Sachs)", "country": "US", "accountTypes": ["CREDITCARD"], "usesUniversalFallback": true, "note": "No native Intuit BID; emit <CREDITCARDMSGSRSV1> with 3000." },
+    { "bid": "3000", "name": "Mercury (Business Banking)", "country": "US", "accountTypes": ["CHECKING", "SAVINGS", "CREDITCARD"], "usesUniversalFallback": true },
+    { "bid": "3000", "name": "Relay Financial", "country": "US", "accountTypes": ["CHECKING", "SAVINGS"], "usesUniversalFallback": true },
+    { "bid": "3000", "name": "Brex", "country": "US", "accountTypes": ["CREDITCARD", "CHECKING"], "usesUniversalFallback": true },
+    { "bid": "3000", "name": "Ramp Corporate Card", "country": "US", "accountTypes": ["CREDITCARD"], "usesUniversalFallback": true },
+    { "bid": "3000", "name": "Wise Business (Multi-Currency)", "country": "GLOBAL", "accountTypes": ["CHECKING"], "usesUniversalFallback": true, "note": "Export one currency wallet per file with matching <CURDEF>." },
+    { "bid": "3000", "name": "PayPal Business", "country": "GLOBAL", "accountTypes": ["CHECKING"], "usesUniversalFallback": true },
+    { "bid": "3000", "name": "Stripe Balance / Treasury", "country": "GLOBAL", "accountTypes": ["CHECKING"], "usesUniversalFallback": true },
+    { "bid": "3000", "name": "Revolut Business (Multi-Currency)", "country": "GLOBAL", "accountTypes": ["CHECKING"], "usesUniversalFallback": true }
+  ],
+  "errorCodes": [
+    {
+      "code": "OLSU-1013",
+      "severity": "error",
+      "summary": "QuickBooks cannot verify the Financial Institution (<INTU.BID>) against fidir.txt.",
+      "fixes": [
+        "Ensure <INTU.BID> exists inside <SONRS> and matches an active entry in your QuickBooks fidir.txt (or use 3000).",
+        "Update the local fidir.txt file under C:\\ProgramData\\Intuit\\QuickBooks <Year>\\Components\\OLB\\branding\\filist\\."
+      ]
+    },
+    {
+      "code": "OL-222",
+      "severity": "error",
+      "summary": "QuickBooks failed to parse the .QBO SGML/XML stream (unescaped '&', malformed header, or invalid characters).",
+      "fixes": [
+        "Escape bare '&' as '&amp;' inside <NAME> and <MEMO> (e.g., 'AT&T' -> 'AT&amp;T').",
+        "Never mix an '<?xml ...?>' declaration with SGML 'OFXHEADER:100' headers.",
+        "Keep <NAME> <= 32 characters and remove control characters."
+      ]
+    },
+    {
+      "code": "OL-221",
+      "severity": "error",
+      "summary": "Web Connect file rejected due to missing required envelope tags, invalid <ACCTID>, or unexpected account type block.",
+      "fixes": [
+        "Keep <ACCTID> <= 22 ASCII alphanumeric characters (no spaces or slashes).",
+        "Include <LEDGERBAL><BALAMT>...</BALAMT><DTASOF>...</DTASOF></LEDGERBAL>.",
+        "Do not emit <BANKID> inside <CREDITCARDMSGSRSV1>."
+      ]
+    },
+    {
+      "code": "OL-301",
+      "severity": "warning",
+      "summary": "Account mismatch, duplicate <FITID>, or online banking connection mapping conflict.",
+      "fixes": [
+        "Generate deterministic unique <FITID> tokens for every transaction inside the file.",
+        "Confirm <ACCTTYPE> matches the target register (checking/savings vs credit card)."
+      ]
+    },
+    {
+      "code": "OL-209",
+      "severity": "warning",
+      "summary": "File header version or character encoding mismatch (e.g. UTF-8 BOM or non-ASCII bytes under CHARSET:1252).",
+      "fixes": [
+        "Use OFXHEADER:100, DATA:OFXSGML, VERSION:102, ENCODING:USASCII, CHARSET:1252 for Desktop Web Connect compatibility."
+      ]
+    },
+    {
+      "code": "OL-232",
+      "severity": "warning",
+      "summary": "Unexpected bank/institution routing code or currency mismatch on import.",
+      "fixes": [
+        "Ensure <CURDEF> is a valid 3-letter uppercase ISO-4217 code matching your company file currency (e.g., USD, CAD, GBP, AUD)."
+      ]
+    }
+  ]
+}
