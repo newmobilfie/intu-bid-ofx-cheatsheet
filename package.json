@@ -1,11 +1,10 @@
 {
-  "name": "intu-bid-ofx-cheatsheet",
+  "name": "ofx-qbo-lint",
   "version": "1.0.0",
   "description": "Open <INTU.BID> financial institution reference, zero-dependency OFX 1.02 / .QBO SGML static header linter CLI, and CC0-1.0 anonymized multi-format bank statement test fixtures.",
   "type": "module",
   "license": "MIT",
   "bin": {
-    "intu-bid-ofx-cheatsheet": "bin/ofx-qbo-lint.mjs",
     "ofx-qbo-lint": "bin/ofx-qbo-lint.mjs"
   },
   "files": [

@@ -1,4 +1,4 @@
-# `intu-bid-ofx-cheatsheet`
+# `ofx-qbo-lint` (`intu-bid-ofx-cheatsheet`)
 
 An open, zero-dependency reference for QuickBooks/Quicken Web Connect **`<INTU.BID>`** institution codes, a static **OFX 1.02 SGML / `.QBO` / `.QFX` header & syntax linter CLI**, and **12 CC0-1.0 synthetic bank statement test fixtures** (`.QBO`, `.OFX`, `.QFX`, `.CSV`, `BAI2`, and ISO 20022 `CAMT.053 v08`).
 
@@ -10,10 +10,10 @@ If you prefer a browser-based, zero-upload visual diagnostic or converter instea
 
 ```bash
 # Run directly via npx (no global install needed)
-npx intu-bid-ofx-cheatsheet path/to/statement.qbo
+npx ofx-qbo-lint path/to/statement.qbo
 
 # Or install globally as `ofx-qbo-lint`
-npm install -g intu-bid-ofx-cheatsheet
+npm install -g ofx-qbo-lint
 ofx-qbo-lint --json path/to/statement.qbo
 
 # Local repository test suite
